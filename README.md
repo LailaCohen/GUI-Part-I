@@ -1,4 +1,4 @@
-# GUI Part I
+# M7 GUI Part I
 In this lesson I learned about designing and creating a window in Eclipse. I really enjoyed this lesson and I'm very excited about what I'm going to create with this knowledge.
 ### What I Did
 * Created a new JFrame
